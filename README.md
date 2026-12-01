@@ -23,63 +23,42 @@ const state = 'Learning'
 
 <table>
 <tr>
-<td><img src="assets/covers/explosive-growth.jpg" height="120" alt="Explosive Growth"></td>
-<td><img src="assets/covers/traction.jpg" height="120" alt="Traction"></td>
-<td><img src="assets/covers/how-big-things-get-done.jpg" height="120" alt="How Big Things Get Done"></td>
-<td><img src="assets/covers/saas-playbook.jpg" height="120" alt="The SaaS Playbook"></td>
-<td><img src="assets/covers/innovators-dilemma.jpg" height="120" alt="The Innovator's Dilemma"></td>
-<td><img src="assets/covers/thinking-machine.jpg" height="120" alt="The Thinking Machine"></td>
+<td><img src="assets/covers/ready-fire-aim.jpg" height="120" alt="Ready, Fire, Aim"></td>
+<td><img src="assets/covers/design-of-everyday-things.jpg" height="120" alt="The Design of Everyday Things"></td>
+<td><img src="assets/covers/100m-offers.jpg" height="120" alt="$100M Offers"></td>
+<td><img src="assets/covers/100m-leads.jpg" height="120" alt="$100M Leads"></td>
+<td><img src="assets/covers/deploy-empathy.jpg" height="120" alt="Deploy Empathy"></td>
+<td><img src="assets/covers/without-their-permission.jpg" height="120" alt="Without Their Permission"></td>
+<td><img src="assets/covers/contagious.jpg" height="120" alt="Contagious"></td>
 </tr>
 </table>
 
 | Rated | Read | Book | Notes |
 |:--|:--|:--|:--|
-| `─────` | Jul&nbsp;2026 | **Explosive Growth** · Cliff Lerner | Stories about companies told from the inside are interesting to me. How much did I learn? Not sure, but a fun read regardless. |
-| `─────` | Jul&nbsp;2026 | **Get Scalable** · Ryan Deiss | Some valuable things here, like the formalization of value engines. Worth more to an actual startup owner than to me. |
-| `─────` | Jul&nbsp;2026 | **Traction** · Weinberg, Mares | A 3.5 that I won't rate: the points it loses are for being less relevant today, not for the quality of the book. Could use an update. |
-| `●●●○○` | Jun&nbsp;2026 | **How Big Things Get Done** · Flyvbjerg, Gardner | Liked it, but it's one or two simple ideas repeated. I wanted more on how to plan well and less on how planning fails. |
-| `●●●●○` | Jun&nbsp;2026 | **The SaaS Playbook** · Rob Walling | Short, dense, and far more timeless than the others in this stretch. |
-| `●●●●○` | May&nbsp;2026 | **The Innovator's Dilemma** · Clayton Christensen | Very insightful, especially right now, with the world adjusting to the most disruptive technology to ever exist. |
-| `●●●○○` | May&nbsp;2026 | **The Thinking Machine** · Stephen Witt | A 2.5. The history, and the objective record of which decisions were made and why, was the interesting part. |
+| `─────` | Nov&nbsp;2026 | **Ready, Fire, Aim** · Michael Masterson | |
+| `●●●●●` | Oct&nbsp;2026 | **The Design of Everyday Things** · Don Norman | A 4.5. Impressed by how casually he pinpoints a million issues, says how they should be solved, and how much of it came true. |
+| `●●●●○` | Sep&nbsp;2026 | **$100M Offers** · Alex Hormozi | Short and practical, and much shorter than Leads. It teaches cheaper tricks than Leads, but maybe that's what you do until you have a brand. |
+| `●●●●●` | Sep&nbsp;2026 | **$100M Leads** · Alex Hormozi | |
+| `●●●●○` | Sep&nbsp;2026 | **Deploy Empathy** · Michele Hansen | |
+| `●●○○○` | Aug&nbsp;2026 | **Without Their Permission** · Alexis Ohanian | Just meh. I like his message, but the book stays on the surface, the jokes don't hit, and the advice is a bit unnecessary. |
+| `●●●○○` | Aug&nbsp;2026 | **Contagious** · Jonah Berger | Real research behind it, distilled into a practical framework. A bit repetitive. |
 
-## Lists
+## From idea to getting users
 
-**Product thinking, in order.** If you read four, read these four, in this order.
+Books I have read on going from a rough idea to getting it in front of people, roughly in order.
 
-- [The Mom Test](https://www.momtestbook.com/) · how to ask questions that don't produce flattering lies
-- [Obviously Awesome](https://www.aprildunford.com/obviously-awesome) · positioning, in an afternoon
-- [Inspired](https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/) · why a few products work and most don't
-- [Shape Up](https://basecamp.com/shapeup) · how to scope work so it actually ships, free to read online
+| Stage | Books | What they cover |
+|:--|:--|:--|
+| Validate | **The Startup Owner's Manual** · **The Mom Test** · **Deploy Empathy** | Turning a vague idea into testable guesses, and talking to people without getting polite lies. |
+| Position | **Obviously Awesome** · **Sales Pitch** | Making it clear what the product is, why it beats alternatives, and how to pitch it. |
+| Build | **Inspired** · **Shape Up** · **The Design of Everyday Things** · **Don't Make Me Think** | Picking what is worth building, scoping work so it ships, and making it easy to use. |
+| Sell and grow | **Ready, Fire, Aim** · **$100M Offers** · **$100M Leads** | Focusing on selling early, shaping an offer people say yes to, and getting strangers in the door. |
 
-**People who explain things visually.** Nobody does this better.
+## Stars
 
-- [Bartosz Ciechanowski](https://ciechanow.ski/) · interactive essays on how physical things work
-- [samwho.dev](https://samwho.dev/) · load balancing, memory allocators, all of it playable
-- [Sebastian Lague](https://www.youtube.com/@SebastianLague) · algorithms and game concepts, beautifully
-- [Acerola](https://www.youtube.com/@Acerola_t) · graphics programming
-- [Pezzza's Work](https://www.youtube.com/@PezzzasWork) · physics simulations, raytracing, ML from scratch
+[![armanckeser's 2026 in GitHub stars: repos starred, stars by month, top languages, earliest find and how many are still alive](https://stard.armanckeser.com/api/card/wrapped.svg?user=armanckeser)](https://stard.armanckeser.com/wrapped/armanckeser)
 
-**Learn CSS properly.** Fundamentals first, then layout intuition.
-
-- [Kevin Powell](https://www.youtube.com/@KevinPowell) · start here
-- [Josh Comeau](https://www.joshwcomeau.com/) · the interactive version
-- [Ahmad Shadeed](https://ishadeed.com/) · layout patterns, deeply
-- [Jake Archibald](https://jakearchibald.com/) · what the browser is actually doing
-- [Juxtopposed](https://www.youtube.com/@juxtopposed) · redesigning bad interfaces
-
-**Python, properly.** Past syntax, into judgment.
-
-- [python-patterns.guide](https://python-patterns.guide/) · patterns, explained clearly
-- [Hynek Schlawack](https://www.youtube.com/@The_Hynek) · domain-driven design and nuance
-- [Trey Hunner](https://treyhunner.com/) · fundamentals
-- [mCoding](https://www.youtube.com/@mCoding) · internals
-- [anthonywritescode](https://www.youtube.com/@anthonywritescode) · open source in practice
-
-**Bootstrapped SaaS.** Building without venture capital.
-
-- [The SaaS Playbook](https://saasplaybook.com/) · the short, dense one
-- [MicroConf](https://www.youtube.com/@MicroConf) · talks from the people who wrote it
-- [Rework](https://basecamp.com/books/rework) · the argument for staying small
+[All my stars](https://github.com/armanckeser?tab=stars) · card made with [Stard](https://github.com/armanckeser/stard)
 
 ## The shelf
 
@@ -131,6 +110,8 @@ Watching: [CodeAesthetic](https://www.youtube.com/@CodeAesthetic) ·
 | `●●●●●` | The Startup Owner's Manual | Blank, Dorf | A framework for understanding companies. Validates or kills a vague idea. Not just for founders. |
 | `●●●●●` | Obviously Awesome | April Dunford | Practical positioning framework that makes customers understand your value immediately |
 | `●●●●●` | The Mom Test | Rob Fitzpatrick | Love short and practical books |
+| `●●●●●` | $100M Leads | Alex Hormozi | |
+| `●●●●●` | The Design of Everyday Things | Don Norman | A 4.5. Pinpoints a million issues, says how to solve them, and most of it came true. |
 | `●●●●○` | Shape Up | Ryan Singer | Methods feel natural. Helped structure my thinking and how I work with a team. |
 | `●●●●○` | Inspired | Marty Cagan | Hits the nail on the head on why some products succeed and others fail |
 | `●●●●○` | Hooked | Nir Eyal | Habit-forming products. Gave me a lot of ideas. |
@@ -140,12 +121,16 @@ Watching: [CodeAesthetic](https://www.youtube.com/@CodeAesthetic) ·
 | `●●●●○` | Sales Pitch | April Dunford | Narratives that differentiate and actually resonate with buyers |
 | `●●●●○` | The Innovator's Dilemma | Clayton Christensen | Very insightful right now, with the world adjusting to the most disruptive technology to ever exist |
 | `●●●●○` | The SaaS Playbook | Rob Walling | Short, dense, timeless |
+| `●●●●○` | Deploy Empathy | Michele Hansen | |
+| `●●●●○` | $100M Offers | Alex Hormozi | Short and practical. Cheaper tricks than Leads, maybe what you do until you have a brand. |
 | `●●●○○` | Good Strategy Bad Strategy | Richard Rumelt | Enjoyed the stories and advice, but after Dunford and The Mom Test, longer business books feel drawn out |
 | `●●●○○` | The Cold Start Problem | Andrew Chen | Good explanation of network effects, much longer than it needs to be. Lost interest in the last third. |
 | `●●●○○` | How Big Things Get Done | Flyvbjerg, Gardner | One or two simple ideas repeated. Wanted more on how to plan well. |
+| `●●●○○` | Contagious | Jonah Berger | Real research, distilled into a practical framework. A bit repetitive. |
 | `─────` | Rework | Jason Fried | Short and anecdotal, but the anecdotes confirm what other books argue for |
 | `─────` | Traction | Weinberg, Mares | A 3.5 I won't rate: loses points for being dated, not for quality |
 | `─────` | Get Scalable | Ryan Deiss | The formalization of value engines was worth having. Better suited to an owner. |
+| `─────` | Ready, Fire, Aim | Michael Masterson | |
 
 - [Marty Cagan's SVPG](https://www.svpg.com/) · I strongly believe in Cagan's product philosophy. Less time: [a summary of Inspired](https://t-ziegelbecker.medium.com/a-summary-of-inspired-by-marty-cagan-9d94e1eeb4bd). Even less: [a talk](https://www.youtube.com/watch?v=e0KJlYe2Rjk).
     - [Prototype Testing](https://www.svpg.com/prototype-testing/) · [The Most Important Thing](https://www.svpg.com/the-most-important-thing/)
@@ -180,6 +165,7 @@ Watching: [CodeAesthetic](https://www.youtube.com/@CodeAesthetic) ·
 | `●●●●○` | BE 2.0 | Jim Collins | Great, but written for leaders of small to medium companies. Maybe one day. |
 | `●●●○○` | Reset | Dan Heath | Read it as an update to Switch. Less substantive, still good. |
 | `●●●○○` | The Thinking Machine | Stephen Witt | A 2.5. The history and the objective record of what was decided and why is the good part. |
+| `●●○○○` | Without Their Permission | Alexis Ohanian | Like the message. The book stays on the surface and the jokes don't hit. |
 | `─────` | Founders at Work | Jessica Livingston | Startup history, enjoyable |
 | `─────` | Explosive Growth | Cliff Lerner | Told from the inside, which I like. How much I learned is less clear. |
 
@@ -260,9 +246,6 @@ Also: [devaslife](https://www.youtube.com/@devaslife) · calm engineering, susta
 </details>
 
 ## Elsewhere
-
-[My GitHub stars](https://github.com/armanckeser?tab=stars) are where software I find
-interesting ends up.
 
 Digital gardens I follow: [ssp.sh](https://www.ssp.sh/brain/) ·
 [tolin.ski](https://tolin.ski/) ·
