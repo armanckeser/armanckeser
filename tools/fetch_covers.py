@@ -1,4 +1,4 @@
-"""Download book cover images from Open Library into `assets/covers/`.
+"""Download book cover images, mostly from Open Library, into `assets/covers/`.
 
 The README pins a small number of covers as its only images. Committing them keeps
 the profile page independent of Open Library's uptime and of GitHub's image proxy
@@ -48,7 +48,14 @@ class CoverByIsbn:
     isbn: str
 
 
-CoverSource = CoverById | CoverByIsbn
+@dataclass(frozen=True)
+class CoverByUrl:
+    """An edition Open Library has no cover for, fetched from a direct image URL."""
+
+    url: str
+
+
+CoverSource = CoverById | CoverByIsbn | CoverByUrl
 
 # Pinned so a re-run always fetches the same edition rather than whatever currently
 # ranks first. Resolve new entries with --resolve, then eyeball the result.
@@ -64,6 +71,22 @@ SHELF: dict[str, CoverSource] = {
     "saas-playbook": CoverById(14624002),
     "innovators-dilemma": CoverById(9274687),
     "thinking-machine": CoverById(15131358),
+    "contagious": CoverById(9039370),
+    # 9507072, the top search hit, is an all-black image.
+    "without-their-permission": CoverById(8445653),
+    "deploy-empathy": CoverById(11950618),
+    "ready-fire-aim": CoverById(2424185),
+    # Open Library has no Hormozi covers and only the 1988 "Psychology of Everyday
+    # Things" edition, so these come from the Goodreads editions that were read.
+    "100m-leads": CoverByUrl(
+        "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1691740604l/196239284._SY475_.jpg"
+    ),
+    "100m-offers": CoverByUrl(
+        "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1627034891l/58612786._SX318_.jpg"
+    ),
+    "design-of-everyday-things": CoverByUrl(
+        "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1442460745l/840._SY475_.jpg"
+    ),
 }
 
 
@@ -127,6 +150,8 @@ def download_cover(slug: str, source: CoverSource) -> Path:
             url = COVER_BY_ID_URL.format(key=cover_id)
         case CoverByIsbn(isbn):
             url = COVER_BY_ISBN_URL.format(key=isbn)
+        case CoverByUrl(direct_url):
+            url = direct_url
 
     request = urllib.request.Request(url, headers={"User-Agent": "armanckeser-readme"})
     with urllib.request.urlopen(
